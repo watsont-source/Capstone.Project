@@ -1,0 +1,97 @@
+/* ===== GLOBAL PAGE STYLES ===== */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0a1a35; /* Dark navy BYU background */
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Header Bar */
+header {
+    background-color: #002e6d; /* BYU Blue */
+    padding: 22px;
+    text-align: center;
+    font-size: 34px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 1px;
+}
+
+/* Main Container */
+.container {
+    width: 92%;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: #11284a;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+
+/* Section Boxes */
+.section {
+    background-color: #173766;
+    margin-bottom: 35px;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.3);
+}
+
+/* Placeholder for text or extra content */
+.placeholder {
+    height: 120px;
+    border: 2px dashed #79a6e5;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* ===== IMAGE SUPPORT (for your imagesfolder) ===== */
+
+/* Makes your images automatically fit nicely */
+img {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.25);
+}
+
+/* Optional: Image Section Boxes */
+.image-box {
+    background-color: #112e57;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 18px;
+    text-align: center;
+}
+.small-img {
+    max-width: 250px;
+}
+.section-flex {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap; /* makes it mobile friendly */
+}
+
+.section-flex img {
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+.photo-row {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* mobile friendly */
+}
+
+.photo-row img {
+    height: 300px;      /* makes all images the same height */
+    width: auto;        /* prevents distortion */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
